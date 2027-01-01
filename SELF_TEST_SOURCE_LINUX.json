@@ -1,0 +1,12 @@
+{
+  "version": "2.5",
+  "frozen": false,
+  "platform": "linux",
+  "ok": true,
+  "python": "3.13.5",
+  "pillow": "12.3.0",
+  "pywin32_import": "not tested (non-Windows)",
+  "tk": "8.6.16",
+  "backup_default_off": true,
+  "auto_transfer_default_on": true
+}

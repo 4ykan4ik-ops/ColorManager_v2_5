@@ -1,0 +1,31 @@
+test_bodies_and_backup (test_transfer.Tests.test_bodies_and_backup) ... ok
+test_dirty_document_not_saved (test_transfer.Tests.test_dirty_document_not_saved) ... ok
+test_failed_face_does_not_save (test_transfer.Tests.test_failed_face_does_not_save) ... ok
+test_imported_faces_and_operation (test_transfer.Tests.test_imported_faces_and_operation) ... ok
+test_plan_actual_and_conflict (test_transfer.Tests.test_plan_actual_and_conflict) ... ok
+test_root_already_correct_body_not (test_transfer.Tests.test_root_already_correct_body_not) ... ok
+test_root_only_no_backup (test_transfer.Tests.test_root_only_no_backup) ... ok
+test_root_rejected_geometry_verified_partial (test_transfer.Tests.test_root_rejected_geometry_verified_partial) ... ok
+test_unknown_root_mode_valid_rgb (test_transfer.Tests.test_unknown_root_mode_valid_rgb) ... ok
+test_checkbox_state_and_scroll_colors (test_workspace.WorkspaceTests.test_checkbox_state_and_scroll_colors) ... ok
+test_commands_independent (test_workspace.WorkspaceTests.test_commands_independent) ... ok
+test_compact_palette_and_brand (test_workspace.WorkspaceTests.test_compact_palette_and_brand) ... ok
+test_dark_nav (test_workspace.WorkspaceTests.test_dark_nav) ... ok
+test_defaults_palette_override_and_auto_transfer (test_workspace.WorkspaceTests.test_defaults_palette_override_and_auto_transfer) ... ok
+test_fixed_layout (test_workspace.WorkspaceTests.test_fixed_layout) ... ok
+test_large_assembly_reuses_cells_and_selection_does_not_rebuild (test_workspace.WorkspaceTests.test_large_assembly_reuses_cells_and_selection_does_not_rebuild) ... ok
+test_log_single_storage_and_limit (test_workspace.WorkspaceTests.test_log_single_storage_and_limit) ... ok
+test_native_scrollbar_drag (test_workspace.WorkspaceTests.test_native_scrollbar_drag) ... ok
+test_no_reports_and_copy (test_workspace.WorkspaceTests.test_no_reports_and_copy) ... ok
+test_pattern_fits_window_and_reuses_image (test_workspace.WorkspaceTests.test_pattern_fits_window_and_reuses_image) ... ok
+test_pattern_partition_exact (test_workspace.WorkspaceTests.test_pattern_partition_exact) ... ok
+test_preview_preserves_scroll_and_palette_widgets (test_workspace.WorkspaceTests.test_preview_preserves_scroll_and_palette_widgets) ... ok
+test_theme_contrast (test_workspace.WorkspaceTests.test_theme_contrast) ... ok
+test_two_color_cells_and_popup (test_workspace.WorkspaceTests.test_two_color_cells_and_popup) ... ok
+test_undo_does_not_keep_com_object (test_workspace.WorkspaceTests.test_undo_does_not_keep_com_object) ... ok
+test_user_backup_folder (test_workspace.WorkspaceTests.test_user_backup_folder) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 6.139s
+
+OK
